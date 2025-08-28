@@ -1,0 +1,29 @@
+.mainDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px;
+  border: 1px solid grey;
+}
+.ul {
+  list-style: none;
+  padding: 0;
+  gap: 20px;
+}
+.li {
+  display: inline;
+  margin-right: 20px;
+}
+.li:hover {
+  color: green;
+  cursor: pointer;
+}
+.liSocial {
+  display: inline;
+  color: grey;
+  margin-right: 30px;
+}
+.liSocial:hover {
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+}
